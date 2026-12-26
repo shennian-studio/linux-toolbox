@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NFS 开机挂载
+Comment=NFS 共享目录开机自动挂载（目标不可达时跳过）
+Exec=bash -c '/home/a1/sh/nfs/nfs-toggle.sh &'
+Icon=folder-network
+Terminal=false
+Hidden=false
+X-KDE-autostart-phase=1

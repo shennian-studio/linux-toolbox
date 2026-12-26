@@ -3,7 +3,7 @@
 status=$(sudo -n systemctl is-active docker 2>/dev/null)
 
 if [ "$status" = "active" ]; then
-    sudo -n systemctl stop docker.socket docker.service
+    sudo -n systemctl stop docker.socket docker.service containerd
     notify-send "Docker" "已关闭" -i docker
 else
     sudo -n systemctl start docker.service
